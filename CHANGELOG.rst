@@ -8,6 +8,7 @@
 - Fix colorized tracebacks duplicating characters of f-string source lines containing named Unicode escapes, such as ``"\N{DEGREE SIGN}"``, on Python 3.12+ (`#1577 <https://github.com/Delgan/loguru/pull/1577>`_, thanks `@tomaionescu <https://github.com/tomaionescu>`_).
 - Fix exceptions not being logged when a source line of the traceback looks like an encoding declaration, such as ``"# Encoding: gzip"`` (`#1608 <https://github.com/Delgan/loguru/issues/1608>`_, thanks `@mafekage <https://github.com/mafekage>`_).
 - Fix ``rotation`` and ``retention`` being affected by working directory changes when the sink path is relative (`#1614 <https://github.com/Delgan/loguru/issues/1614>`_, thanks `@GharsallahDev <https://github.com/GharsallahDev>`_).
+- Add support for showing variable values in f-string debug expressions such as ``f"{x=}"`` when ``diagnose=True`` (`#1616 <https://github.com/Delgan/loguru/issues/1616>`_, thanks `@mafekage <https://github.com/mafekage>`_).
 
 `0.8.0`_ (2026-11-11)
 =====================
